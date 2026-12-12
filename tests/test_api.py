@@ -11,7 +11,7 @@ def test_get_status():
     result = requests.get(BASE_URL + "/posts/1", timeout=10)
     print("API:", BASE_URL)
     print("GET /posts/1:", result.status_code)
-    assert result.status_code == 500
+    assert result.status_code == 200
 
 
 def test_get_content():
